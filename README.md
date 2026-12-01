@@ -11,7 +11,7 @@ Banners](https://svg-banners.vercel.app/api?type=typeWriter&text1=Welcome%20to%2
 
 - 🌱  I occasionally implement research papers to gain a deeper understanding of advanced topics in deep learning.
 
-- ⚡ On the side, I keep refreshing my Node.js fundamentals by building projects every now and then. My most recent project using sockets and nodejs is: [securechat.world](https://www.securechat.world/)
+- ⚡ On the side, I keep refreshing my backend fundamentals by building projects every now and then. My most recent project: [Brain](https://brain-102804184252.us-west1.run.app/)
 
 - 📫 How to reach me **gamini.vishnu@gmail.com**
 
